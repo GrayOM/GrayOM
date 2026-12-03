@@ -6,10 +6,10 @@
 
 <br>
 
-[![Published CVEs](https://img.shields.io/badge/Published_CVEs-6-d73a49?style=for-the-badge)](#-published-findings--cves--credits)
-[![Credited findings](https://img.shields.io/badge/Credited_findings-8-0969da?style=for-the-badge)](#-published-findings--cves--credits)
+[![Published CVEs](https://img.shields.io/badge/Published_CVEs-7-d73a49?style=for-the-badge)](#-published-findings--cves--credits)
+[![Credited findings](https://img.shields.io/badge/Credited_findings-9-0969da?style=for-the-badge)](#-published-findings--cves--credits)
 [![Bug bounties](https://img.shields.io/badge/Bug_bounties-6-2da44e?style=for-the-badge)](#-bug-bounties)
-[![In coordinated disclosure](https://img.shields.io/badge/In_coordinated_disclosure-7-bf8700?style=for-the-badge)](#-in-coordinated-disclosure)
+[![In coordinated disclosure](https://img.shields.io/badge/In_coordinated_disclosure-6-bf8700?style=for-the-badge)](#-in-coordinated-disclosure)
 
 </div>
 
@@ -30,6 +30,7 @@ My methods and tooling get better every day, and every finding below was confirm
 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | Cross-Account Authorization Bypass (IDOR via source_id) | ![Low](https://img.shields.io/badge/-Low-0969da?style=flat-square) | **CVE-2026-115725** · [VulnCheck advisory](https://www.vulncheck.com/advisories/chatwoot-before-4.17.0-cross-account-authorization-bypass-via-source-id) (VulnCheck CNA) |
 | [aptabase/aptabase](https://github.com/aptabase/aptabase) | Account Takeover via Published Default Secret (forged sign-in links) | ![Low](https://img.shields.io/badge/-Low-0969da?style=flat-square) | **CVE-2026-125758** · [GHSA-gc76-cqm4-vqcf](https://github.com/aptabase/aptabase/security/advisories/GHSA-gc76-cqm4-vqcf) |
 | [gravitl/netmaker](https://github.com/gravitl/netmaker) | Improper Authorization (cross-network signaling & sender identity spoofing) | ![Medium](https://img.shields.io/badge/-Medium-bf8700?style=flat-square) | [GHSA-whf3-wf84-xjh2](https://github.com/gravitl/netmaker/security/advisories/GHSA-whf3-wf84-xjh2) |
+| [GamiPress](https://wordpress.org/plugins/gamipress/) (WordPress plugin) | Stored Cross-Site Scripting (Subscriber → Administrator) | ![Medium](https://img.shields.io/badge/-Medium-bf8700?style=flat-square) | **CVE-2026-138521** · Patchstack (fixed in 8.2.0) |
 
 
 ## 💰 Bug bounties
@@ -48,7 +49,7 @@ Findings the vendor rewarded at its own discretion. Amounts are not listed.
 
 ## ⏳ In coordinated disclosure
 
-> **7** more findings have been confirmed by their vendor or the programme's CNA and are waiting for publication.
+> **6** more findings have been confirmed by their vendor or the programme's CNA and are waiting for publication.
 > Details will appear here once each vendor publishes.
 
 ## 🛠️ How I work
