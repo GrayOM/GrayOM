@@ -8,7 +8,7 @@
 
 [![Published CVEs](https://img.shields.io/badge/Published_CVEs-7-d73a49?style=for-the-badge)](#-published-findings--cves--credits)
 [![Credited findings](https://img.shields.io/badge/Credited_findings-9-0969da?style=for-the-badge)](#-published-findings--cves--credits)
-[![Bug bounties](https://img.shields.io/badge/Bug_bounties-6-2da44e?style=for-the-badge)](#-bug-bounties)
+[![Bug bounties](https://img.shields.io/badge/Bug_bounties-7-2da44e?style=for-the-badge)](#-bug-bounties)
 [![In coordinated disclosure](https://img.shields.io/badge/In_coordinated_disclosure-6-bf8700?style=for-the-badge)](#-in-coordinated-disclosure)
 
 </div>
@@ -45,6 +45,7 @@ Findings the vendor rewarded at its own discretion. Amounts are not listed.
 | [supertokens/supertokens-core](https://github.com/supertokens/supertokens-core) | App-scoped API key takes over sibling applications | ![Critical](https://img.shields.io/badge/-Critical-8b0000?style=flat-square) | **CVE-2026-123800** · [GHSA-4rf2-xqvf-8rcx](https://github.com/supertokens/supertokens-core/security/advisories/GHSA-4rf2-xqvf-8rcx) |
 | [supertokens/supertokens-core](https://github.com/supertokens/supertokens-core) | API Key & IP Checks Skipped for Unknown App IDs (App ID Existence Oracle) | ![Medium](https://img.shields.io/badge/-Medium-bf8700?style=flat-square) | [GHSA-8q27-96vx-r652](https://github.com/supertokens/supertokens-core/security/advisories/GHSA-8q27-96vx-r652) |
 | [supertokens/supertokens-node](https://github.com/supertokens/supertokens-node) | Path Confusion | ![Medium](https://img.shields.io/badge/-Medium-bf8700?style=flat-square) | [GHSA-46hr-c4pm-7mx5](https://github.com/supertokens/supertokens-node/security/advisories/GHSA-46hr-c4pm-7mx5) |
+| KakaoStyle (카카오스타일) | Not disclosed | — | KISA KNVD bug bounty (Korea Internet & Security Agency) |
 
 
 ## ⏳ In coordinated disclosure
